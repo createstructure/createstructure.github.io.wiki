@@ -16,14 +16,6 @@
   - [2.0_2020-03-24](#20_2020-03-24)
   - [1.0_2020-03-24](#10_2020-03-24)
 
-#### 7.2_2021-02_14
-  - Optimized the change method
-  - Added the auto-generate token option
-  - Unified the createstructure.c files for
-    - Debian/ Ubuntu
-    - Windows
-  - Optimized README.md
-
 #### 7.1_2021-02_13
   - Change internal team variable (team pointer => team name)
   - Adjust emoji

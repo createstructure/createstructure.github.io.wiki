@@ -1,4 +1,3 @@
-![](https://static.thenounproject.com/png/121187-200.png)
   - [Description](./description)
   - [Required](./required)
   - [Installation](./installation)

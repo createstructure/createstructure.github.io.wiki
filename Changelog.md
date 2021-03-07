@@ -19,6 +19,10 @@
   - [2.0_2020-03-24](#20_2020-03-24)
   - [1.0_2020-03-24](#10_2020-03-24)
 
+#### 7.5_2021-03-07
+  - Fixed a bug
+  - Added the avariability for not-texual files
+
 #### 7.4_2021-03-07
   - Fixed a minor bug
 

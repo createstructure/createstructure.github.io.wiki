@@ -1,4 +1,6 @@
 ![](https://www.ashoka.org/sites/default/files/styles/medium_1600x1000/public/old_way_new_way.jpg?itok=3JnbJz4O)
+  - [7.3_2021-03-07](#73_2021-03-07)
+  - [7.2_2021-03-04](#72_2021-03-04)
   - [7.1_2021-02-13](#71_2021-02-13)
   - [7.0_2021-01-11](#70_2021-01-11)
   - [6.2_2021-01-04](#62_2021-01-04)
@@ -16,7 +18,23 @@
   - [2.0_2020-03-24](#20_2020-03-24)
   - [1.0_2020-03-24](#10_2020-03-24)
 
-#### 7.1_2021-02_13
+#### 7.3_2021-03-07
+  - Fixed few bugs
+
+#### 7.2_2021-03-04
+  - Optimized the change method
+  - Added the auto-generate token option
+  - Unified the createstructure.c files for
+    - Debian/ Ubuntu
+    - Windows
+  - Optimized README.md
+  - Created [wiki](https://github.com/createstructure/createstructure/wiki)
+  - Automate Ubuntu package push to launchpad server
+  - Optimized choco package
+  - Uniformed all to use private templates or the once on createstructure organization
+  - create_structure => createstructure
+
+#### 7.1_2021-02-13
   - Change internal team variable (team pointer => team name)
   - Adjust emoji
   - Add a parameter to create a template eg. -temp --template
@@ -54,7 +72,7 @@
   - removed some untils lines
   - accelerated the code
   - parametrized the folder to be ignored
-  - start to use multitreading (41 sec. -> 10 sec.) (I made this test using [this template](https://github.com/CastellaniDavide/py-template))
+  - start to use multitreading (41 sec. -> 10 sec.) (I made this test using [this template](https://github.com/createstructure/py-template))
   - optimized imports
   - optimised variables
 

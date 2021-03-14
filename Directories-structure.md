@@ -20,7 +20,7 @@
     - createstructure.nuspec
     - ReadMe.md
     - set.txt
-  - create_structure
+  - createstructure
     - __init __.py
   - debian
     - createstructure
@@ -47,5 +47,10 @@
     - README.md
   - requirements
     - requirements.txt
+  - snap
+    - snapcraft.yaml
+  - snap-bin
+    - CMakeLists.txt
+    - createstructure.c
   - setup.py
   - .gitignore

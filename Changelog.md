@@ -1,4 +1,5 @@
 ![](https://www.ashoka.org/sites/default/files/styles/medium_1600x1000/public/old_way_new_way.jpg?itok=3JnbJz4O)
+  - [7.7_2021-03-14](#76_2021-03-14)
   - [7.6_2021-03-13](#76_2021-03-13)
   - [7.5_2021-03-07](#75_2021-03-07)
   - [7.4_2021-03-07](#74_2021-03-07)
@@ -21,7 +22,12 @@
   - [2.0_2020-03-24](#20_2020-03-24)
   - [1.0_2020-03-24](#10_2020-03-24)
 
-#### 7.5_2021-03-13
+#### 7.7_2021-03-13
+  - Added snap package
+  - Optimized README.md
+  - Optimized wiki
+
+#### 7.6_2021-03-13
   - Optimized launcher (createstructure.c)
 
 #### 7.5_2021-03-07

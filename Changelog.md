@@ -1,4 +1,5 @@
 ![](https://www.ashoka.org/sites/default/files/styles/medium_1600x1000/public/old_way_new_way.jpg?itok=3JnbJz4O)
+  - [7.9_2021-04-04](#79_2021-04-04)
   - [7.8_2021-03-14](#78_2021-03-14)
   - [7.7_2021-03-14](#77_2021-03-14)
   - [7.6_2021-03-13](#76_2021-03-13)
@@ -22,6 +23,11 @@
   - [3.0_2020-08-15](#30_2020-08-15)
   - [2.0_2020-03-24](#20_2020-03-24)
   - [1.0_2020-03-24](#10_2020-03-24)
+
+#### 7.9_2021-04-04
+  - Fixed a bug in the python code
+  - Optimized choco package
+  - Added envirorments for GitHub Action on every release
 
 #### 7.8_2021-03-13
   - Fixed a bug

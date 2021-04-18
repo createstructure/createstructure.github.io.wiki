@@ -13,3 +13,4 @@
     - [5. Try it](./5.%20try%20it)
   - [Directories structure](./directories%20structure)
   - [Changelog](./changelog)
+  - [Scrum board](https://github.com/createstructure/createstructure/projects/1)

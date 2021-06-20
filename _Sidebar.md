@@ -2,6 +2,8 @@
   - [Table of contents](./table-of-contents)
   - [repo-structure](./repo-structure)
   - [Requirements](./requirements)
+  - [Use it](./use-it)
+    - [Use the REST/API](./use-it)
   - [How to create your own template](./how-to-create-your-own-template)
     - 1 Use template option
     - 2 Personalize it

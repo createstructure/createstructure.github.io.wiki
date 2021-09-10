@@ -4,6 +4,7 @@
   - [Requirements](./requirements)
   - [Use it](./use-it)
     - [Use the REST/API](./use-it)
+    - [Use the Android app](./use-it)
   - [How to create your own template](./how-to-create-your-own-template)
     - 1 Use template option
     - 2 Personalize it

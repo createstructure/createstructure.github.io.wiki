@@ -8,7 +8,8 @@
 ├── README.md
 ├── _config.yml
 ├── createstructure.glb
-└── createstructure.png
+├── createstructure.png
+└── subscription-to-the-service.md
 
-0 directories, 7 files
+0 directories, 8 files
 ```

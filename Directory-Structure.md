@@ -9,7 +9,8 @@
 ├── _config.yml
 ├── createstructure.glb
 ├── createstructure.png
+├── how-to-contribute.md
 └── subscription-to-the-service.md
 
-0 directories, 8 files
+0 directories, 9 files
 ```

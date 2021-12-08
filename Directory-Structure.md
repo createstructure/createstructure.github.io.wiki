@@ -2,15 +2,13 @@
 
 ```
 ../repo
+├── CODE_OF_CONDUCT.md
 ├── LICENSE
 ├── Privacy-Policy.md
 ├── README.md
+├── _config.yml
 ├── createstructure.glb
-├── createstructure.png
-└── docs # documentation
-    ├── CODE_OF_CONDUCT.md
-    ├── README.md
-    └── _config.yml
+└── createstructure.png
 
-1 directory, 8 files
+0 directories, 7 files
 ```

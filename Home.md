@@ -1,6 +1,6 @@
 ## :octocat: Description :octocat:
 This repo is made to make it easier to contain all the documentation of the createstructure project.
-![createstructure/createstructure.github.io](https://opengraph.githubassets.com/dcca98f537458c9916f467b92a527064fa6a66630636c7722692d7e81e0a953c/createstructure/createstructure.github.io)
+![createstructure/createstructure.github.io](https://opengraph.githubassets.com/e58735a8ebf214039330f5d24b9964c348cd1dbf8f08f76fb9d0b3fd732ac9dd/createstructure/createstructure.github.io)
 ![BMC createstructure](https://raw.githubusercontent.com/createstructure/createstructure.github.io/main/BMC.jpg)
 
 Made by Castellani Davide

@@ -16,7 +16,7 @@ To get more info about how it works and how can you can contribute, please go to
 
 ### createstructure.github.io
 This repo is made to make it easier to contain all the documentation of the createstructure project.
-![createstructure/createstructure.github.io](https://opengraph.githubassets.com/5aaa608033843dd6609340c88d4516a4ee22dc7682b9b0eb99a6efd0d979e6cc/createstructure/createstructure.github.io)
+![createstructure/createstructure.github.io](https://opengraph.githubassets.com/22b02239d6d37c8519311329bf43ffc0e3ed1d07c996b0a08ee173abc520ca57/createstructure/createstructure.github.io)
 ![BMC createstructure](https://raw.githubusercontent.com/createstructure/createstructure.github.io/main/BMC.jpg)
 
 Made by Castellani Davide

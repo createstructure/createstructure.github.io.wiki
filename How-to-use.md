@@ -1,4 +1,4 @@
-## :octocat: How to use :octocat: the createstructure service
+## :octocat: How to use :octocat:
 
 > To use the createstructure service, you need to be [subscribed to the createstructure service](./subscription-to-the-service.md).
 

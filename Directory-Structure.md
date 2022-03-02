@@ -2,7 +2,7 @@
 
 ```
 ../repo
-├── BMC.jpg
+├── BMC.svg
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE
 ├── Privacy-Policy.md

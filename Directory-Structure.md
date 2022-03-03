@@ -2,7 +2,6 @@
 
 ```
 ../repo
-├── BMC.svg
 ├── CODE_OF_CONDUCT.md
 ├── LICENSE
 ├── Privacy-Policy.md
@@ -16,5 +15,5 @@
 ├── how-to-use.md
 └── subscription-to-the-service.md
 
-0 directories, 13 files
+0 directories, 12 files
 ```

@@ -8,12 +8,13 @@
 ├── README.md
 ├── _config.yml
 ├── createstructure.github.io.drawio
-├── createstructure.glb
-├── createstructure.png
 ├── how-to-contribute.md
 ├── how-to-create-your-own-template.md
 ├── how-to-use.md
+├── img
+│   ├── createstructure.glb
+│   └── createstructure.png
 └── subscription-to-the-service.md
 
-0 directories, 12 files
+1 directory, 12 files
 ```

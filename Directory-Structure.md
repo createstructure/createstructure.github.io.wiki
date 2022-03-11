@@ -12,9 +12,10 @@
 ├── how-to-create-your-own-template.md
 ├── how-to-use.md
 ├── img
+│   ├── createstructure.github.io-BMC.svg
 │   ├── createstructure.glb
 │   └── createstructure.png
 └── subscription-to-the-service.md
 
-1 directory, 12 files
+1 directory, 13 files
 ```
